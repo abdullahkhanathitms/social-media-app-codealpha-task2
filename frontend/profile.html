@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Profile • Sastagram</title>
+<meta name="description" content="View profiles, posts, and follow activity on Sastagram." />
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body data-page="profile">
+
+  <header class="mobile-topbar">
+    <a href="index.html" class="mobile-topbar__logo" aria-label="Sastagram home">
+      <svg viewBox="0 0 24 24" fill="none" width="28" height="28"><defs><linearGradient id="igG1" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#833AB4"/><stop offset="50%" stop-color="#FD1D1D"/><stop offset="100%" stop-color="#FCB045"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" stroke="url(#igG1)" stroke-width="2.2"/><circle cx="12" cy="12" r="4.5" stroke="url(#igG1)" stroke-width="2.2"/><circle cx="17.5" cy="6.5" r="1.2" fill="url(#igG1)"/></svg>
+      <span class="mobile-topbar__logo-word">Sastagram</span>
+    </a>
+    <div class="mobile-topbar__actions">
+      <button type="button" class="icon-btn" data-open-create aria-label="Create post">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><path d="M12 8.2v7.6M8.2 12h7.6"/></svg>
+      </button>
+      <a href="notifications.html" class="icon-btn" aria-label="Notifications">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5a6 6 0 0 1 12 0c0 4.2 1.5 5.5 2 6.5H4c.5-1 2-2.3 2-6.5Z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <div class="app-shell">
+
+    <aside class="sidebar" aria-label="Primary navigation">
+      <a href="index.html" class="sidebar__logo" aria-label="Sastagram home">
+        <span class="sidebar__logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" width="30" height="30"><defs><linearGradient id="igG2" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#833AB4"/><stop offset="50%" stop-color="#FD1D1D"/><stop offset="100%" stop-color="#FCB045"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" stroke="url(#igG2)" stroke-width="2.2"/><circle cx="12" cy="12" r="4.5" stroke="url(#igG2)" stroke-width="2.2"/><circle cx="17.5" cy="6.5" r="1.2" fill="url(#igG2)"/></svg>
+        </span>
+        <span class="sidebar__logo-word">Sastagram</span>
+      </a>
+
+      <nav class="sidebar__nav">
+        <a href="index.html" class="nav-link" data-nav-link="home">
+          <span class="nav-link__icon-default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.8V20a1 1 0 0 0 1 1h4.2v-6.2h2.6V21h4.2a1 1 0 0 0 1-1V9.8"/></svg></span>
+          <span class="nav-link__icon-filled"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.2 2.5 11h2.7v9a1 1 0 0 0 1 1h4.6v-6.4h2.4V21h4.6a1 1 0 0 0 1-1v-9h2.7L12 3.2Z"/></svg></span>
+          <span>Home</span>
+        </a>
+        <a href="search.html" class="nav-link" data-nav-link="search">
+          <span class="nav-link__icon-default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.2"/><path d="m20.5 20.5-4.3-4.3"/></svg></span>
+          <span class="nav-link__icon-filled"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.2"/><path d="m20.5 20.5-4.3-4.3"/></svg></span>
+          <span>Search</span>
+        </a>
+        <a href="explore.html" class="nav-link" data-nav-link="explore">
+          <span class="nav-link__icon-default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="m15.3 8.7-2 4.6-4.6 2 2-4.6 4.6-2Z"/></svg></span>
+          <span class="nav-link__icon-filled"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2a9.8 9.8 0 1 0 0 19.6 9.8 9.8 0 0 0 0-19.6Zm3.9 6-2.1 4.9-4.9 2.1 2.1-4.9 4.9-2.1Z"/></svg></span>
+          <span>Explore</span>
+        </a>
+        <a href="notifications.html" class="nav-link" data-nav-link="notifications">
+          <span class="nav-link__icon-default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5a6 6 0 0 1 12 0c0 4.2 1.5 5.5 2 6.5H4c.5-1 2-2.3 2-6.5Z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg></span>
+          <span class="nav-link__icon-filled"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 9.5a6 6 0 0 1 12 0c0 4.2 1.5 5.5 2 6.5H4c.5-1 2-2.3 2-6.5Z"/><path d="M10 19.5a2 2 0 0 0 4 0" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span>
+          <span>Notifications</span>
+        </a>
+        <button type="button" class="nav-link sidebar__create" data-open-create>
+          <span class="nav-link__icon-default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><path d="M12 8.2v7.6M8.2 12h7.6"/></svg></span>
+          <span>Create</span>
+        </button>
+        <a href="profile.html" class="nav-link" data-nav-link="profile">
+          <span class="nav-link__avatar"><img data-current-user-avatar src="" alt="Your profile" /></span>
+          <span>Profile</span>
+        </a>
+      </nav>
+
+      <div class="sidebar__spacer"></div>
+
+      <div class="sidebar__more-wrap">
+        <button type="button" class="nav-link" data-more-btn aria-haspopup="true" aria-expanded="false">
+          <span class="nav-link__icon-default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span>
+          <span>More</span>
+        </button>
+        <div class="more-menu" data-more-menu role="menu">
+          <button class="more-menu__item" type="button" role="menuitem">Settings</button>
+          <button class="more-menu__item" type="button" role="menuitem">Saved</button>
+          <button class="more-menu__item" type="button" role="menuitem" data-toggle-theme>Switch appearance 🌙</button>
+          <button class="more-menu__item more-menu__item--danger" type="button" role="menuitem">Log out</button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <div class="main-content__inner">
+        <h1 class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);" data-profile-page-title>Profile</h1>
+
+        <section class="profile-header" data-profile-header aria-label="Profile overview">
+          <p class="empty-state">Loading profile…</p>
+        </section>
+
+        <nav class="profile-tabs" aria-label="Profile sections">
+          <span class="profile-tab is-active">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M3.5 9.5h17M9.5 9.5V21"/></svg>
+            Posts
+          </span>
+          <span class="profile-tab">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3.8h12v16.4l-6-4-6 4V3.8Z"/></svg>
+            Saved
+          </span>
+      </div>
+    </main>
+
+    <aside class="right-panel" aria-label="Your account and suggestions" style="visibility:hidden;pointer-events:none;"></aside>
+  </div>
+
+  <nav class="bottom-nav" aria-label="Primary navigation">
+    <a href="index.html" class="bottom-nav__link" data-nav-link="home" aria-label="Home">
+      <span class="nav-link__icon-default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 9.8V20a1 1 0 0 0 1 1h4.2v-6.2h2.6V21h4.2a1 1 0 0 0 1-1V9.8"/></svg></span>
+      <span class="nav-link__icon-filled"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.2 2.5 11h2.7v9a1 1 0 0 0 1 1h4.6v-6.4h2.4V21h4.6a1 1 0 0 0 1-1v-9h2.7L12 3.2Z"/></svg></span>
+    </a>
+    <a href="search.html" class="bottom-nav__link" data-nav-link="search" aria-label="Search">
+      <span class="nav-link__icon-default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.2"/><path d="m20.5 20.5-4.3-4.3"/></svg></span>
+    </a>
+    <button type="button" class="bottom-nav__link" data-open-create aria-label="Create post">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><path d="M12 8.2v7.6M8.2 12h7.6"/></svg>
+    </button>
+    <a href="notifications.html" class="bottom-nav__link" data-nav-link="notifications" aria-label="Notifications">
+      <span class="nav-link__icon-default"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9.5a6 6 0 0 1 12 0c0 4.2 1.5 5.5 2 6.5H4c.5-1 2-2.3 2-6.5Z"/><path d="M10 19.5a2 2 0 0 0 4 0"/></svg></span>
+      <span class="nav-link__icon-filled"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 9.5a6 6 0 0 1 12 0c0 4.2 1.5 5.5 2 6.5H4c.5-1 2-2.3 2-6.5Z"/><path d="M10 19.5a2 2 0 0 0 4 0" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></span>
+    </a>
+    <a href="profile.html" class="bottom-nav__link" data-nav-link="profile" aria-label="Profile">
+      <span class="nav-link__avatar"><img data-current-user-avatar src="" alt="" /></span>
+    </a>
+  </nav>
+
+  <!-- Create Post modal (present on every page) -->
+  <div class="modal" data-create-modal hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="createModalTitle">
+    <div class="modal__panel" role="document">
+      <div class="modal__header">
+        <button type="button" class="icon-btn" data-modal-close aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg>
+        </button>
+        <h2 id="createModalTitle">Create new post</h2>
+        <span style="width:34px"></span>
+      </div>
+      <form class="modal__body" data-create-form novalidate>
+        <input type="file" accept="image/*" hidden data-create-file />
+        <div class="dropzone" data-create-dropzone tabindex="0" role="button" aria-label="Select an image to upload">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="m4 17 5-5 3.5 3.5L17 10l3 3"/></svg>
+          <p><strong>Click to upload</strong> or drag and drop an image here</p>
+        </div>
+        <div class="create-preview" data-create-preview hidden>
+          <img data-create-preview-img alt="Selected photo preview" />
+          <button type="button" class="create-preview__change" data-create-change>Change photo</button>
+        </div>
+        <textarea class="create-caption" data-create-caption placeholder="Write a caption..." rows="3" maxlength="2200" aria-label="Caption"></textarea>
+        <div class="create-actions">
+          <button type="button" class="btn btn--ghost" data-create-cancel>Cancel</button>
+          <button type="submit" class="btn btn--primary" data-create-submit disabled>Share</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Post detail modal (present on every page that shows posts) -->
+  <div class="modal post-modal" data-post-modal hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Post detail">
+    <div class="modal__panel" role="document">
+      <button type="button" class="icon-btn modal__close" data-modal-close aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+      <div class="post-modal__media">
+        <img data-modal-image src="" alt="" />
+      </div>
+      <div class="post-modal__side">
+        <header class="post-modal__header">
+          <span class="avatar"><img data-modal-avatar src="" alt="" /></span>
+          <div class="post-modal__header-meta">
+            <a href="#" class="post-modal__username" data-modal-username></a>
+            <div class="post-card__time" data-modal-time></div>
+          </div>
+          <button type="button" class="icon-btn" aria-label="More options">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </header>
+        <div class="post-modal__comments">
+          <p class="post-modal__caption"><span><span class="comment__username" data-modal-caption-user></span><span data-modal-caption-text></span></span></p>
+          <ul data-modal-comments></ul>
+        </div>
+        <footer class="post-modal__footer">
+          <div class="post-modal__actions">
+            <div class="post-card__actions-left">
+              <button class="icon-btn like-btn" type="button" data-modal-like aria-pressed="false" aria-label="Like">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.2s-7.6-4.6-9.9-9.3C.6 7.2 2.4 4 5.9 4c2 0 3.4 1 6.1 3.8C14.7 5 16.1 4 18.1 4c3.5 0 5.3 3.2 3.8 6.9-2.3 4.7-9.9 9.3-9.9 9.3Z"/></svg>
+              </button>
+              <button class="icon-btn" type="button" aria-label="Comment">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.3c0 4.3-4 7.8-9 7.8a10 10 0 0 1-3.1-.5L3 21l1.5-4.2A7.6 7.6 0 0 1 3 12.3C3 8 7 4.5 12 4.5s9 3.5 9 7.8Z"/></svg>
+              </button>
+              <button class="icon-btn" type="button" aria-label="Share">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-7-7 18-2.6-7.4L3 11Z"/></svg>
+              </button>
+            </div>
+            <button class="icon-btn save-btn" type="button" aria-label="Save">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.8h12v16.4l-6-4-6 4V3.8Z"/></svg>
+            </button>
+          </div>
+          <p class="post-modal__likes" data-modal-likes-count></p>
+          <p class="post-card__time" style="margin-bottom:6px;">Comments: <span data-modal-comment-count>0</span></p>
+          <form class="post-modal__comment-form" data-modal-comment-form>
+            <input type="text" placeholder="Add a comment..." aria-label="Add a comment" />
+            <button type="submit" disabled>Post</button>
+          </form>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auth Modal (Login / Register) -->
+  <div class="modal auth-modal" data-auth-modal hidden aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__panel auth-modal__panel" role="document">
+      <div class="modal__header">
+        <button type="button" class="icon-btn" data-modal-close aria-label="Close">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg>
+        </button>
+        <div class="auth-modal__logo">
+          <svg viewBox="0 0 24 24" fill="none" width="28" height="28"><defs><linearGradient id="igAuthGProfile" x1="2" y1="2" x2="22" y2="22" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#833AB4"/><stop offset="50%" stop-color="#FD1D1D"/><stop offset="100%" stop-color="#FCB045"/></linearGradient></defs><rect x="2" y="2" width="20" height="20" rx="6" stroke="url(#igAuthGProfile)" stroke-width="2.2"/><circle cx="12" cy="12" r="4.5" stroke="url(#igAuthGProfile)" stroke-width="2.2"/><circle cx="17.5" cy="6.5" r="1.2" fill="url(#igAuthGProfile)"/></svg>
+          <span class="sidebar__logo-word">Sastagram</span>
+        </div>
+        <span style="width:34px"></span>
+      </div>
+
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab is-active" data-auth-tab="login">Log In</button>
+        <button type="button" class="auth-tab" data-auth-tab="register">Sign Up</button>
+      </div>
+
+      <div class="auth-modal__error" data-auth-error hidden></div>
+
+      <!-- Login Form -->
+      <form class="auth-form" data-auth-form="login">
+        <div class="form-group">
+          <label for="loginUser">Username or Email</label>
+          <input type="text" id="loginUser" required placeholder="e.g. abdullah or alexjohn" autocomplete="username" />
+        </div>
+        <div class="form-group">
+          <label for="loginPass">Password</label>
+          <div class="password-input-wrap">
+            <input type="password" id="loginPass" required placeholder="Enter password" autocomplete="current-password" />
+            <button type="button" class="toggle-password" data-toggle-pass aria-label="Toggle password visibility">👁️</button>
+          </div>
+        </div>
+        <button type="submit" class="btn btn--primary auth-submit">Log In</button>
+        <p class="auth-switch-prompt">Don't have an account? <button type="button" data-switch-auth="register">Sign up</button></p>
+      </form>
+
+      <!-- Register Form -->
+      <form class="auth-form" data-auth-form="register" hidden>
+        <div class="form-group">
+          <label for="regName">Full Name</label>
+          <input type="text" id="regName" required placeholder="e.g. Abdullah Khan" />
+        </div>
+        <div class="form-group">
+          <label for="regUser">Username</label>
+          <input type="text" id="regUser" required placeholder="e.g. abdullah.dev" autocomplete="username" />
+        </div>
+        <div class="form-group">
+          <label for="regEmail">Email Address</label>
+          <input type="email" id="regEmail" placeholder="name@example.com" autocomplete="email" />
+        </div>
+        <div class="form-group">
+          <label for="regPass">Password</label>
+          <div class="password-input-wrap">
+            <input type="password" id="regPass" required placeholder="Create password" autocomplete="new-password" />
+            <button type="button" class="toggle-password" data-toggle-pass aria-label="Toggle password visibility">👁️</button>
+          </div>
+        </div>
+        <button type="submit" class="btn btn--primary auth-submit">Create Account</button>
+        <p class="auth-switch-prompt">Have an account? <button type="button" data-switch-auth="login">Log in</button></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/users.js"></script>
+  <script src="js/comments.js"></script>
+  <script src="js/posts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
